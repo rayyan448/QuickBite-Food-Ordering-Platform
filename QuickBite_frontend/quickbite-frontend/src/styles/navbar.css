@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #0f0f0f;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff9f1c;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #eee;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #ff9f1c;
+}
+
+.signup-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #ff9f1c;
+  color: #000 !important;
+  font-weight: 600;
+}
